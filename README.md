@@ -1,33 +1,38 @@
-# Android Projects 📱
-It's the project with Android Applications starting from the basic level to the advanced level.
+# Android Projects
 
-## Donation 💸
+[![CI](https://github.com/halilozel1903/AndroidProjects/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/AndroidProjects/actions/workflows/ci.yml)
 
-If this project help 💁 you to develop, you can give me a cup of coffee. ☕
+The two classic Android layouts next to each other: `LinearLayout` and `RelativeLayout`, written in XML with a comment at every step.
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/halilozel1903)
+## Screenshots
 
-## License ℹ️
+| LinearLayout | RelativeLayout |
+| :---: | :---: |
+| <img src="docs/screenshots/linear.png" width="220" alt="LinearLayout"> | <img src="docs/screenshots/relative.png" width="220" alt="RelativeLayout"> |
+
+## The layouts
+
+| Layout | How it places its children | File |
+| --- | --- | --- |
+| `LinearLayout` | One after the other, in a column or a row. `layout_weight` shares the space that is left | [linear_layout.xml](app/src/main/res/layout/linear_layout.xml) |
+| `RelativeLayout` | Relative to the parent (`layout_centerInParent`) or to another child (`layout_toEndOf`) | [relative_layout.xml](app/src/main/res/layout/relative_layout.xml) |
+
+For a new screen, `ConstraintLayout` or Jetpack Compose is the better choice today. These two are still in a lot of code, so they are good to know. The app itself shows the XML files in Compose with [`AndroidView`](app/src/main/java/com/halil/ozel/androidprojects/MainActivity.kt).
+
+## Run it
+
+Open the project in a current Android Studio and run the `app` configuration, or build it from the command line with JDK 21:
+
+```bash
+git clone https://github.com/halilozel1903/AndroidProjects.git
+cd AndroidProjects
+./gradlew installDebug
 ```
-MIT License
 
-Copyright (c) 2022 Halil OZEL
+## Support
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+If this project helped you, you can [buy me a coffee](https://www.buymeacoffee.com/halilozel1903).
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## License
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+MIT, see [LICENSE](LICENSE).
