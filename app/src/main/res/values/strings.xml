@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Projects</string>
+    <string name="linear_layout">LinearLayout</string>
+    <string name="linear_layout_about">Places its children one after the other. A weight shares the space that is left.</string>
+    <string name="relative_layout">RelativeLayout</string>
+    <string name="relative_layout_about">Places each child relative to its parent or to another child.</string>
+    <string name="name">Name</string>
+    <string name="notifications">Notifications</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="volume">Volume</string>
+    <string name="one_part">1 part</string>
+    <string name="two_parts">2 parts</string>
+    <string name="center">Center</string>
+    <string name="above">Above</string>
+    <string name="below">Below</string>
+    <string name="start">Start</string>
+    <string name="end">End</string>
+    <string name="top_start">Top start</string>
+    <string name="bottom_end">Bottom end</string>
+</resources>
