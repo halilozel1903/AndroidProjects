@@ -6,7 +6,9 @@ The two classic Android layouts next to each other: `LinearLayout` and `Relative
 
 ## Screenshots
 
-<!-- shots -->
+| LinearLayout | RelativeLayout |
+| :---: | :---: |
+| <img src="docs/screenshots/linear.png" width="220" alt="LinearLayout"> | <img src="docs/screenshots/relative.png" width="220" alt="RelativeLayout"> |
 
 ## The layouts
 
